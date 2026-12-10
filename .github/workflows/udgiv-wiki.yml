@@ -1,0 +1,50 @@
+name: Udgiv brugermanualen
+
+# Mappen wiki/ er kilden til den offentlige wiki.
+# Ved hver push til master kopieres mappen 1:1 til wikien.
+# Sider, der rettes direkte i wikien, bliver overskrevet ved næste udgivelse.
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'wiki/**'
+      - '.github/workflows/udgiv-wiki.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: udgiv-wiki
+  cancel-in-progress: false
+
+jobs:
+  udgiv:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Kontrollér mappen wiki/
+        run: |
+          test -f wiki/Home.md || { echo "wiki/Home.md mangler. Udgivelsen stoppes, så wikien ikke tømmes."; exit 1; }
+
+      - name: Synkronisér wiki/ til wikien
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git clone --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.wiki.git" "$RUNNER_TEMP/wiki"
+          rsync -a --delete --exclude '.git' wiki/ "$RUNNER_TEMP/wiki/"
+          subject="$(git log -1 --format=%s)"
+          cd "$RUNNER_TEMP/wiki"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Wikien svarer allerede til wiki/. Intet at udgive."
+            exit 0
+          fi
+          git diff --cached --stat
+          git commit -m "Udgiv brugermanualen fra ${GITHUB_SHA::7}: ${subject}"
+          git push origin HEAD

@@ -1,0 +1,62 @@
+*Klargjort til piloten. Brug vejledningen, når dit firmas Administration viser fanen Import.*
+
+Som firmaadministrator kan du importere nye kunder og opdatere eksisterende kundekort under **Administration → Import → Kunder**. Du kan importere kundelisten først og opgaverne bagefter.
+
+## Forbered kundelisten
+
+Brug én række pr. kunde. Kun **kundenummer** og **kundenavn** er obligatoriske. Gem en kopi af det relevante ark som **CSV UTF-8** i Excel. Hvis kundenumrene har foranstillede nuller, skal de bevares som tekst. Kontrollér fx, at `0017` stadig står som `0017` i CSV-filen.
+
+### Eksempel på kolonnevalg
+
+| Kolonne i din liste | Eksempel på værdi | Vælg i importen |
+| --- | --- | --- |
+| Klientnr. | 0017 | Kundenummer |
+| Gammel sortering | B | Bruges ikke |
+| Firmanavn | Eksempel ApS | Kundenavn |
+| Att. | Anna Eksempel | Kontaktperson |
+| Kontaktmail | post@example.org | Mailadresse |
+
+## Mulige felter
+
+| Felt | Indhold |
+| --- | --- |
+| 1. Kundenummer | Obligatorisk. Firmaets eget nummer bruges også ved genimport. |
+| 2. Kundenavn | Obligatorisk. Navn på virksomheden, foreningen eller personen. |
+| 3. CVR-nr. | Otte cifre. Kan stå tomt for fx en privatperson. |
+| 4. Kontaktperson | Navnet på kontaktpersonen hos kunden. |
+| 5. Mailadresse | Én kontaktmail til kunden, fx en fælles postkasse. |
+| 6. Kundetype | Selskab, personlig virksomhed, privatperson, andelsboligforening, forening, solcellekunde eller anden kunde. |
+| 7. Kundeansvarlig | Den faste medarbejder i revisionsfirmaet. |
+| 8. Balancedato | Regnskabsårets sidste dag, fx 30/06 eller 31/12. |
+| 9. Momsperiode | Ingen moms, måned, kvartal eller halvår. |
+| 10. Løbende bogføring | Ingen bogføring, bogfører selv, ugentlig, månedlig, kvartalsvis, halvårlig eller årlig. |
+| 11. Regnskabsprogram | Programmets navn. En eventuel API-tilslutning foretages særskilt. |
+| 12. Vi laver regnskab | Ja/nej til, om revisionsfirmaet udarbejder årsregnskabet. |
+| 13. Acontofakturering | Ingen, månedlig, kvartalsvis eller halvårlig. |
+| 14. Note om kunden | Praktisk besked, fx hvordan kunden afleverer bilag. |
+| 15. Koncernrolle | For selskaber. Brug *Ikke i koncern*, *Administrationsselskab i koncern* eller *Øvrigt selskab i koncern*. |
+| 16. Erklæringstype | Ingen erklæring, assistance, review, udvidet gennemgang eller revision. |
+| 17. Erklæring gælder fra regnskabsår | Første regnskabsår for den valgte erklæring, fx 2026. |
+| 18. Skatteordning | Brug *Almindelig*, *KAO* eller *VSO*. |
+| 19. DPR | Ja/nej til indkomst- og formueopgørelse. |
+| 20. Ægtefællens kundenummer | Ægtefællens egen kundepost, når aftalen omfatter ægtefællens selvangivelse. |
+| 21. Budget for andelsboligforening | Ja/nej til at udarbejde budget. |
+| 22. Forbrugsopgørelse for andelsboligforening | Ja/nej til at udarbejde forbrugsopgørelsen. |
+
+## Importér kundelisten
+
+1. Vælg **Vælg CSV-fil**. Gennemse udsnittet, og vælg **Tilknyt felter**. Både komma og semikolon kan adskille kolonnerne. Hver fil kan rumme op til 2.000 datarækker, 100 kolonner og 2 MB.
+2. Vælg kundekortfelt for hver relevant kolonne. Lad øvrige kolonner stå på **Bruges ikke**. For kundeansvarlig kan du angive en aktiv medarbejders arbejdsmail eller et entydigt navn.
+3. Vælg **Gennemgå kunder**. Kundenummeret genkender kundekortet i firmaet. Åbn **Se felter** for at kontrollere værdierne. Ved en ændring ser du den tidligere og den foreslåede værdi. Markér **Godkend ændring** på de rækker, du vil opdatere. Tomme felter bevarer tidligere værdier.
+4. Vælg **Godkend import**. Resultatet viser hver række som **Oprettet**, **Opdateret**, **Oversprunget** eller **Afvist**. Kontrollér kundekortet under **Kunder**. Ret eventuelle afviste rækker, og indlæs filen igen.
+
+## Hvis en række kræver afklaring
+
+- Et kundenummer må kun optræde én gang pr. fil. Bevar foranstillede nuller, og kontrollér nummeret mod kundelisten.
+- Kontrollér kundetypen, når du medtager opgaveaftaler. Angiv fx *Selskab* for koncernrolle og *Andelsboligforening* for forbrugsopgørelse. Tilknyt erklæringstypen sammen med et eventuelt startår.
+- Ægtefællens nummer skal tilhøre en eksisterende kunde. Ved opstart kan du importere begge kundekort først og derefter genimportere med tilknytningen.
+- En beskyttet kundetype kræver den sædvanlige gennemgang på kundekortet. En API-forbindelse administreres under **Fælles login**.
+
+Kundegodkendelsen registreres særskilt. Importen opretter ingen *Kundeoprettelse*-opgave. Opgaveaftaler på kundekortet kan udløse firmaets almindelige opgaver.
+
+[Opgaveimport](https://github.com/tobenski/RevisorAI-manual/wiki/Opgaveimport) · [Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)
