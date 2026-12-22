@@ -20,6 +20,8 @@ Alle medarbejdere i firmaet kan registrere anlægget. En kunde med kundetypen **
 2. Skriv årets aflæsning i **Årets produktion**. Tidligere år står nedenfor og kan rettes.
 3. Vælg **Gem solcelleanlæg**.
 
+Har ejeren både et anlæg og andre opgaver hos jer, er anlægget sin egen kunde. Skriv ejerens kundenummer i **Hovedkunde (kundenummer)**. Så står der et link til hovedkunden øverst på solcellekunden og et link til solcellekunden øverst på hovedkunden.
+
 Et tomt felt betyder, at produktionen ikke er oplyst. Skriv 0, hvis anlægget ikke har produceret. Under **Historik** kan du se, hvem der har ændret et tal, og hvad det var før. Mange kunder på én gang kan du indlæse under **Administration → Import → Kunder**.
 
 ## Kundeopstart

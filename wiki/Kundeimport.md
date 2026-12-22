@@ -44,7 +44,8 @@ Brug én række pr. kunde. Kun **kundenummer** og **kundenavn** er obligatoriske
 | 22. Forbrugsopgørelse for andelsboligforening | Ja/nej til at udarbejde forbrugsopgørelsen. |
 | 23. Solceller tilslutningsår | Året anlægget blev tilsluttet, med fire cifre, fx 2012. |
 | 24. Anlægsstørrelse (kW) | Anlæggets størrelse, fx 6 eller 5,85. |
-| 25. Solcelleproduktion 2012 (kWh) og frem | Én kolonne pr. år til og med indeværende år. Kolonner med navnet *Prod 2025* osv. bliver genkendt. |
+| 25. Hovedkunde (kundenummer) | Ejerens kundenummer, når ejeren også er kunde hos jer. Hovedkunden skal være oprettet først. |
+| 26. Solcelleproduktion 2012 (kWh) og frem | Én kolonne pr. år til og med indeværende år. Kolonner med navnet *Prod 2025* osv. bliver genkendt. |
 
 ## Initialer på medarbejderne
 
