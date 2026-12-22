@@ -58,7 +58,7 @@ Brug én række pr. kunde. Kun **kundenummer** og **kundenavn** er obligatoriske
 | 36. Fast note til acontofakturering | Vises på acontofaktureringen og følger med til de næste. |
 | 37. Vi laver selvangivelse | Ja/nej for personlige kundetyper. Skriv *Nej*, når fx et interessentskab kun skal have regnskab, fordi ejerne selv er kunder med hver sin selvangivelse. Tomt felt betyder Ja for nye kunder. |
 
-Ansvarlig for moms, bogføring, årsregnskab og selvangivelse gælder både de åbne opgaver og de næste perioder. Kundens kundeansvarlige ændres ikke. Uden en værdi får den kundeansvarlige opgaven.
+Ansvarlig for moms, bogføring, årsregnskab og selvangivelse gælder både de åbne opgaver og de næste perioder. Kundens kundeansvarlige ændres ikke. Uden en værdi får den kundeansvarlige opgaven. Engagementsforespørgslen følger årsregnskabets ansvarlige. De faste noter til moms og bogføring lægges på alle kundens åbne perioder.
 
 Har kunden allerede en åben acontofakturering, flyttes den til den første faktureringsmåned, hvis den ikke er påbegyndt. Det kræver, at du er teamleder eller opgaveansvarlig. Når en acontofakturering er afsluttet, følger de næste den aftalte rytme.
 
