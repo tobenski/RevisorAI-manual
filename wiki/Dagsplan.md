@@ -24,7 +24,7 @@ Når ingen kollega kan overtage, viser **Foreslåede interne frister** kunden, o
 
 Den foreslåede dato er den dag, hvor opgaven bliver færdig med din nuværende plan. Vælg **Godkend ny intern frist** for at flytte fristen, eller **Afvis forslag** for at beholde den. Et afvist forslag kommer først igen, hvis opgavens interne frist ændres. Den officielle frist ændres ikke.
 
-Er firmaet registreret lukket i en periode, regner dagsplanen ikke med arbejdstid i perioden, og det står over listen. En administrator kan rette perioden under **Administration → Firmaets lukkedage**. Listen viser 10 forslag pr. side.
+Er firmaet registreret lukket i en periode, regner dagsplanen ikke med arbejdstid i perioden, og det står over listen. En teamleder eller administrator kan rette perioden under **Administration → Firmaets lukkedage**. Listen viser 10 forslag pr. side.
 
 ## Tag din kalender med i planen
 
