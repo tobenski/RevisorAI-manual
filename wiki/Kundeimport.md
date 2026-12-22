@@ -46,6 +46,12 @@ Brug én række pr. kunde. Kun **kundenummer** og **kundenavn** er obligatoriske
 | 24. Anlægsstørrelse (kW) | Anlæggets størrelse, fx 6 eller 5,85. |
 | 25. Hovedkunde (kundenummer) | Ejerens kundenummer, når ejeren også er kunde hos jer. Hovedkunden skal være oprettet først. |
 | 26. Solcelleproduktion 2012 (kWh) og frem | Én kolonne pr. år til og med indeværende år. Kolonner med navnet *Prod 2025* osv. bliver genkendt. |
+| 27. Ansvarlig for moms | Initialer, arbejdsmail eller entydigt navn på den, der laver momsopgaven. Kunden skal have en momsperiode. |
+| 28. Fast note til moms | Vises på momsopgaven og følger med til de næste perioder. |
+| 29. Ansvarlig for bogføring | Den, der laver bogføringsopgaven. Kunden skal have en bogføringsperiode. |
+| 30. Fast note til bogføring | Vises på bogføringsopgaven og følger med til de næste perioder. |
+
+Ansvarlig for moms og bogføring gælder både den åbne opgave og de næste perioder. Kundens kundeansvarlige ændres ikke. Uden en værdi får den kundeansvarlige opgaven.
 
 ## Initialer på medarbejderne
 
