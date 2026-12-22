@@ -32,7 +32,7 @@ Brug én række pr. kunde. Kun **kundenummer** og **kundenavn** er obligatoriske
 | 10. Løbende bogføring | Ingen bogføring, bogfører selv, ugentlig, månedlig, kvartalsvis, halvårlig eller årlig. |
 | 11. Regnskabsprogram | Programmets navn. En direkte forbindelse til programmet opretter du bagefter under **Administration → Fælles login**. |
 | 12. Vi laver regnskab | Ja/nej til, om revisionsfirmaet udarbejder årsregnskabet. |
-| 13. Acontofakturering | Ingen, månedlig, kvartalsvis eller halvårlig. |
+| 13. Acontofakturering | Ingen, månedlig, kvartalsvis, halvårlig eller årlig. |
 | 14. Note om kunden | Praktisk besked, fx hvordan kunden afleverer bilag. |
 | 15. Koncernrolle | For selskaber. Brug *Ikke i koncern*, *Administrationsselskab i koncern* eller *Øvrigt selskab i koncern*. |
 | 16. Erklæringstype | Ingen erklæring, assistance, review, udvidet gennemgang eller revision. |
@@ -52,8 +52,14 @@ Brug én række pr. kunde. Kun **kundenummer** og **kundenavn** er obligatoriske
 | 30. Fast note til bogføring | Vises på bogføringsopgaven og følger med til de næste perioder. |
 | 31. Ansvarlig for årsregnskab | Den, der laver årsregnskabet. Kunden skal have en regnskabsaftale og en balancedato. |
 | 32. Ansvarlig for selvangivelse | Den, der laver selvangivelsen. Kræver en personlig kundetype. |
+| 33. Første faktureringsmåned | Måneden for den næste acontofakturering, fx 03/2027. Er feltet tomt, begynder faktureringen i den aktuelle måned. |
+| 34. Acontobeløb | Aftalt beløb i kroner ekskl. moms, fx 5.000. Kunden skal have en acontofakturering. |
+| 35. Acontotekst | Vises som **Periode / opgave** på acontofaktureringen. |
+| 36. Fast note til acontofakturering | Vises på acontofaktureringen og følger med til de næste. |
 
 Ansvarlig for moms, bogføring, årsregnskab og selvangivelse gælder både de åbne opgaver og de næste perioder. Kundens kundeansvarlige ændres ikke. Uden en værdi får den kundeansvarlige opgaven.
+
+Har kunden allerede en åben acontofakturering, flyttes den til den første faktureringsmåned, hvis den ikke er påbegyndt. Det kræver, at du er teamleder eller opgaveansvarlig. Når en acontofakturering er afsluttet, følger de næste den aftalte rytme.
 
 ## Initialer på medarbejderne
 
