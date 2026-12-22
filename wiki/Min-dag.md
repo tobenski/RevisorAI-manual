@@ -26,7 +26,10 @@ Her står det, som en kollega venter på, at du tager stilling til:
 
 ## Officielle frister og dagens prioritering
 
-**Officielle frister** viser de officielle frister for dine opgaver de næste 30 dage, den nærmeste først. **Dagens prioritering** viser et kort uddrag af din [dagsplan](https://github.com/tobenski/RevisorAI-manual/wiki/Dagsplan).
+**Officielle frister** viser de officielle frister for dine opgaver de næste 30 dage, den nærmeste først. **Dagens prioritering** viser et kort uddrag af din [dagsplan](https://github.com/tobenski/RevisorAI-manual/wiki/Dagsplan). Hver linje viser kundenummer og navn, opgaven og perioden. Klik på kunden for at åbne opgaven.
+
+- **Planlagt i dag**: de opgaver, der er plads til i dag, og hvor lang tid hver af dem er sat til.
+- **Officielle frister i fare**: opgaver, der ikke kan nås inden den officielle frist, eller hvor fristen er passeret. Den nærmeste frist står først, og du kan se, hvor meget arbejdstid der mangler. Er der flere end 10, åbner **Se alle** hele listen i dagsplanen.
 
 ## Få mere plads
 
