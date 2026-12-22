@@ -50,8 +50,10 @@ Brug én række pr. kunde. Kun **kundenummer** og **kundenavn** er obligatoriske
 | 28. Fast note til moms | Vises på momsopgaven og følger med til de næste perioder. |
 | 29. Ansvarlig for bogføring | Den, der laver bogføringsopgaven. Kunden skal have en bogføringsperiode. |
 | 30. Fast note til bogføring | Vises på bogføringsopgaven og følger med til de næste perioder. |
+| 31. Ansvarlig for årsregnskab | Den, der laver årsregnskabet. Kunden skal have en regnskabsaftale og en balancedato. |
+| 32. Ansvarlig for selvangivelse | Den, der laver selvangivelsen. Kræver en personlig kundetype. |
 
-Ansvarlig for moms og bogføring gælder både den åbne opgave og de næste perioder. Kundens kundeansvarlige ændres ikke. Uden en værdi får den kundeansvarlige opgaven.
+Ansvarlig for moms, bogføring, årsregnskab og selvangivelse gælder både de åbne opgaver og de næste perioder. Kundens kundeansvarlige ændres ikke. Uden en værdi får den kundeansvarlige opgaven.
 
 ## Initialer på medarbejderne
 
