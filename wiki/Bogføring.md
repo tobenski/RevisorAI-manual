@@ -14,7 +14,7 @@ Under **Kunder → Stamdata → Opgaveaftaler → Løbende bogføring** vælger 
 
 For **Uge 49 - 2026** viser opgaven mandag den 7. december som tidligste start og tirsdag den 8. december som intern frist. Året 2026 har start den 4. januar 2027 og intern frist den 1. februar.
 
-På **Stamdata** ser du den opgaveansvarlige, estimatet, status og resttid. Blyanten ved **Frekvens** åbner kundeaftalen. Er opgaven oprettet manuelt, kommer frekvensen fra oprettelsen. Den ansvarlige eller en teamleder kan bruge blyanten ved **Forventet tidsforbrug** og gemme timer og minutter. Indtil arbejdet går i gang, er resttiden den samme som det forventede tidsforbrug. Under arbejdet kan du rette resttiden særskilt på arbejdssiden.
+På **Stamdata** ser du den opgaveansvarlige, estimatet, status og resttid. Blyanten ved **Frekvens** åbner kundeaftalen. Er opgaven oprettet manuelt, kommer frekvensen fra oprettelsen. Den ansvarlige eller en teamleder kan bruge blyanten ved **Forventet tidsforbrug** og gemme timer og minutter. Indtil arbejdet går i gang, er resttiden den samme som det forventede tidsforbrug. Under arbejdet kan du rette resttiden under **Arbejdstrin** i **Status, ventetid og resttid**.
 
 Brug blyanten ved **Intern frist** og vælg **Gem intern frist**. Nye perioder bruger samme antal kalenderdage efter periodeslut, dog tidligst startdatoen. På en manuelt oprettet opgave uden periodeslut regnes afstanden fra startdatoen. Allerede oprettede perioder beholder deres frist. Brug **Ret opgaveperiode** på en opgave fra kundens aftale, hvis selve perioden er forkert, og der endnu ikke er registreret arbejde på perioden.
 
@@ -37,7 +37,7 @@ På **Stamdata** har du to store tekstfelter. Skriv fx »Mangler bilag til købe
 
 ## Dokumentér afstemninger og kladder
 
-Vælg **Åbn opgavens arbejdsside** nederst på **Stamdata**. Under **Arbejdspapirer og fund** gemmer du kilde, version, resultat og begrundelse. Under **Balancekonti og manglende bilag** kan du registrere kladdesaldo og bogført saldo, afstemme bankudtog og samle manglende bilag i et beskedudkast. Brug betalingsreferencen igen ved modtagelse. På debitor- og kreditorkonti registrerer du rigtighed og forventet betaling for poster mindst 60 dage over forfald.
+Vælg fanen **Bilag og dokumentation**. Under **Arbejdspapirer og fund** gemmer du kilde, version, resultat og begrundelse. Under **Balancekonti og manglende bilag** kan du registrere kladdesaldo og bogført saldo, afstemme bankudtog og samle manglende bilag i et beskedudkast. Brug betalingsreferencen igen ved modtagelse. På debitor- og kreditorkonti registrerer du rigtighed og forventet betaling for poster mindst 60 dage over forfald.
 
 Her kan du også dokumentere periodisering, afskrivninger og afgang samt gennemgå **Konteringsforslag og kladder**. Ved en understøttet regnskabsforbindelse kan du oprette eller genfinde en ubogført kladde. Kontrollér den faktiske bogføring og saldo, når kladden er behandlet. Ved overdragelse foreslår den ansvarlige eller en leder en kollega og vælger, om det gælder perioden eller også kommende perioder. Kollegaen accepterer på **Min dag**.
 

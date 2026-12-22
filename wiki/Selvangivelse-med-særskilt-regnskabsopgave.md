@@ -12,9 +12,9 @@ På et udført trin kan du vælge **Gem dato** eller **Genåbn trin**. Vælg **I
 
 Når alle trin er udført eller fravalgt, står opgaven som **Klar til lukning**. Vælg **Luk opgave**. Skal opgaven godkendes af en kollega, fx fordi du ikke selv må afslutte denne type opgave, skifter status i stedet til **Til godkendelse**. Kollegaen gennemgår registreringerne og vælger **Godkend rapport og afslut**. Den afsluttede opgave findes under **Kunder → Historik → Afsluttede opgaver**.
 
-## Supplerende oplysninger på arbejdssiden
+## Supplerende oplysninger
 
-Fra **Stamdata** kan du vælge **Åbn opgavens arbejdsside**. Her kan du gemme supplerende oplysninger og dokumentation. Det er frivilligt: du kan registrere trinene og lukke opgaven uden at bruge arbejdssiden.
+På fanen **Bilag og dokumentation** kan du gemme supplerende oplysninger og dokumentation. Det er frivilligt: du kan registrere trinene og lukke opgaven uden at bruge fanen.
 
 ## Start på virksomhedens afsluttede regnskab
 
@@ -28,7 +28,7 @@ Bekræft indkomstår, virksomhed og ordning samt eventuel **Indkomst- og formueo
 2. Arkivér personens årsopgørelse og vælg den konkrete version. Sammenhold med Skat Nova, vælg **Stemmer** eller **Afvigelse**, og vælg **Gem kontrol af årsopgørelsen**. En afvigelse kræver en forklaring.
 3. Hvis der er aftalt indkomst- og formueopgørelse, vælger du den arkiverede version og bekræfter de krævede underskrifter fra kunde, godkendt revisor og eventuelt ægtefælle.
 
-På arbejdssiden kan du registrere status og resttid, dokumentere fund med reference og version og foreslå en overdragelse. Modtageren tager stilling på **Min dag**.
+Under **Arbejdstrin** kan du rette status og resttid i **Status, ventetid og resttid**. Fund med reference og version gemmer du på fanen **Bilag og dokumentation**. Du foreslår en overdragelse under **Plan og overdragelse** på **Stamdata**. Modtageren tager stilling på **Min dag**.
 
 **Frist.** Selvangivelsen får automatisk den officielle frist 1. juli året efter indkomståret, fordi kunden har virksomhed. Falder datoen i en weekend eller på en helligdag, flyttes den til næste arbejdsdag. Du kan rette fristen under **Stamdata**.
 

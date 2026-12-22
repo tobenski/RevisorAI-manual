@@ -24,13 +24,13 @@ Som opgaveansvarlig eller teamleder kan du klikke på trinnets knap i opgavelist
 
 Når alle trin er udført eller fravalgt, står opgaven som **Klar til lukning**. Vælg **Luk opgave** i trinoversigten eller panelet. Først da oprettes næste regnskabsår, hvis der er aftalt gentagelse. Det nye år får den faste note, de tilbagevendende fravalg og det forventede tidsforbrug. Årets udførelsesdatoer bliver på den afsluttede opgave under **Kunder → Historik → Afsluttede opgaver**. Kapacitetsplanen medregner forventede kommende år.
 
-Vælg **Åbn opgavens arbejdsside** nederst på **Stamdata**. Her kan du dokumentere arbejdet undervejs. Et regnskab, der allerede lå **Til godkendelse** ved overgangen til arbejdstrinene, kan stadig færdigbehandles med den eksisterende rapport og godkender.
+Vælg fanen **Bilag og dokumentation**. Her kan du dokumentere arbejdet undervejs. Et regnskab, der allerede lå **Til godkendelse** ved overgangen til arbejdstrinene, kan stadig færdigbehandles med den eksisterende rapport og godkender.
 
 Brug typen til årsregnskabet for fx en personlig virksomhed. Kontrollér kundens regnskabsaftale og balancedag, og at opgaven dækker det ønskede regnskabsår. En eventuel personlig selvangivelse har sin egen opgave. Hvis der er aftalt særskilt regnskab, skal klasse A-regnskabet være afsluttet, før personens indberetning registreres.
 
 ## Årets arbejdspapirer og godkendelser
 
-Åbn **Afsnit på årsopgaven** på arbejdssiden. Brug **Gå til et arbejdstrin** for at finde et bestemt punkt. Under **Formalia** gennemgår du kundevurdering, aftalebrev, ID, LassoX, Creditro, bogføringsprocedure, ejerbog, vedtægter og stiftelsesdokument. Registrér kontrolgrundlag eller begrund **Ikke relevant**, hvor det er muligt. Under **Bilag og arbejdsgrundlag** kan du vise den anvendte bilagsversion ved siden af opgaven.
+Vælg fanen **Bilag og dokumentation**. Under **Afsnit på årsopgaven** springer du til det afsnit, du skal bruge. De enkelte kontroller ligger i **Detaljerede kontroller og arbejdspunkter**. Under **Formalia** gennemgår du kundevurdering, aftalebrev, ID, LassoX, Creditro, bogføringsprocedure, ejerbog, vedtægter og stiftelsesdokument. Registrér kontrolgrundlag eller begrund **Ikke relevant**, hvor det er muligt. Under **Bilag og arbejdsgrundlag** kan du vise den anvendte bilagsversion ved siden af opgaven.
 
 1. Under **Årsafstemninger** registrerer du balancedagen og de specifikationer, du har brugt, med deres version. Afstem primo og ultimo pr. konto, forklar differencer, og dokumentér væsentlige udsving. Ved periodisering, anlæg og afgang kan du dokumentere beregninger og følge kladder frem til bogføringen.
 2. Under **Kontotilknytning** gennemgår du forslag til IT-revisor-konti. Kontrollér fordelingen, frigiv **Saldobalance til IT-revisor**, hent CSV-filen og indlæs den uden automatisk moms. Ændringer i afstemningerne kræver en ny kontrol og eksport.
@@ -41,7 +41,7 @@ Brug typen til årsregnskabet for fx en personlig virksomhed. Kontrollér kunden
 
 Dokumentér den leverede regnskabsversion. Hvis skattearket er uden relevans for kunden, kan du registrere en begrundelse. Hvis kunden selv bogfører og gennemgang er tilvalgt, afklarer du også de åbne kontroller og rettelsesforslag. Tag stilling til fakturering og afslut årsopgaven, så det afsluttede grundlag kan bruges på årets personlige skatteopgave.
 
-På arbejdssiden kan du registrere status og resttid, dokumentere fund med reference og version og foreslå en overdragelse. Modtageren tager stilling på **Min dag**.
+Under **Arbejdstrin** kan du rette status og resttid i **Status, ventetid og resttid**. Fund med reference og version gemmer du på fanen **Bilag og dokumentation**. Du foreslår en overdragelse under **Plan og overdragelse** på **Stamdata**. Modtageren tager stilling på **Min dag**.
 
 Kommer der nyt materiale efter lukning, kan du åbne den afsluttede opgave og vælge **Opret opfølgningsopgave**.
 

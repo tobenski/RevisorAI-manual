@@ -12,9 +12,9 @@ På et udført trin kan du vælge **Gem dato** eller **Genåbn trin**. Vælg **I
 
 Når alle trin er udført eller fravalgt, står opgaven som **Klar til lukning**. Vælg **Luk opgave**. Skal opgaven godkendes af en kollega, fx fordi du ikke selv må afslutte denne type opgave, skifter status i stedet til **Til godkendelse**. Kollegaen gennemgår registreringerne og vælger **Godkend rapport og afslut**. Den afsluttede opgave findes under **Kunder → Historik → Afsluttede opgaver**.
 
-## Supplerende oplysninger på arbejdssiden
+## Supplerende oplysninger
 
-Fra **Stamdata** kan du vælge **Åbn opgavens arbejdsside**. Her kan du gemme supplerende oplysninger og dokumentation. Det er frivilligt: du kan registrere trinene og lukke opgaven uden at bruge arbejdssiden.
+På fanen **Bilag og dokumentation** kan du gemme supplerende oplysninger og dokumentation. Det er frivilligt: du kan registrere trinene og lukke opgaven uden at bruge fanen.
 
 Brug typen til en person, hvor firmaets aftale alene omfatter selvangivelsen, fx en privatperson eller solcellekunde uden særskilt regnskabsopgave. Der må kun være én behandlet skatteopgave pr. person og indkomstår. På en selvstændig skatteopgave gennemgår du også formaliapunkterne og gemmer grundlag for kontrollen eller begrundelsen for et fravalg.
 
@@ -28,7 +28,7 @@ Bekræft indkomstår, virksomhed og ordning samt eventuel **Indkomst- og formueo
 
 En kunde med en selvangivelsesaftale uden særskilt regnskab kan få indberetningen registreret uden først at afslutte en regnskabsopgave. Hvis en manuelt oprettet opgave er sat op med virksomhed, kontrollerer appen også, om årets klasse A-regnskab er afsluttet.
 
-På arbejdssiden kan du registrere status og resttid, dokumentere fund med reference og version og foreslå en overdragelse. Modtageren tager stilling på **Min dag**.
+Under **Arbejdstrin** kan du rette status og resttid i **Status, ventetid og resttid**. Fund med reference og version gemmer du på fanen **Bilag og dokumentation**. Du foreslår en overdragelse under **Plan og overdragelse** på **Stamdata**. Modtageren tager stilling på **Min dag**.
 
 **Frist.** Selvangivelsen får automatisk en officiel frist året efter indkomståret: 1. juli for en kunde med typen **Personlig virksomhed** og ellers 1. maj. Falder datoen i en weekend eller på en helligdag, flyttes den til næste arbejdsdag. Du kan rette fristen under **Stamdata**.
 

@@ -12,9 +12,9 @@ På et udført trin kan du vælge **Gem dato** eller **Genåbn trin**. Vælg **I
 
 Når alle trin er udført eller fravalgt, står opgaven som **Klar til lukning**. Vælg **Luk opgave**. Skal opgaven godkendes af en kollega, fx fordi du ikke selv må afslutte denne type opgave, skifter status i stedet til **Til godkendelse**. Kollegaen gennemgår registreringerne og vælger **Godkend rapport og afslut**. Den afsluttede opgave findes under **Kunder → Historik → Afsluttede opgaver**.
 
-## Supplerende oplysninger på arbejdssiden
+## Supplerende oplysninger
 
-Fra **Stamdata** kan du vælge **Åbn opgavens arbejdsside**. Her kan du gemme supplerende oplysninger og dokumentation. Det er frivilligt: du kan registrere trinene og lukke opgaven uden at bruge arbejdssiden.
+På fanen **Bilag og dokumentation** kan du gemme supplerende oplysninger og dokumentation. Det er frivilligt: du kan registrere trinene og lukke opgaven uden at bruge fanen.
 
 ## Opret budgetarbejdet på foreningen
 
@@ -26,6 +26,6 @@ Aktivér budget under andelsboligforeningens **Stamdata → Opgaveaftaler**. Bud
 2. Udarbejd budgettet i firmaets arbejdspapir. Registrér under **Arbejdspapirer og fund**, hvilken version og hvilke forudsætninger udkastet bygger på. Registrér fx en aftalt prisstigning med reference til bestyrelsens beslutning. Ved manglende input kan du angive, hvem du afventer, og ajourføre resttiden.
 3. Registrér afleveringen med den konkrete budgetversion og angiv, hvad der eventuelt skal følges op på før generalforsamlingen. Den afsluttede budgetopgave kan genfindes særskilt fra årsregnskabet.
 
-På arbejdssiden kan du registrere status og resttid, dokumentere fund med reference og version og foreslå en overdragelse. Modtageren tager stilling på **Min dag**.
+Under **Arbejdstrin** kan du rette status og resttid i **Status, ventetid og resttid**. Fund med reference og version gemmer du på fanen **Bilag og dokumentation**. Du foreslår en overdragelse under **Plan og overdragelse** på **Stamdata**. Modtageren tager stilling på **Min dag**.
 
 [Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)
