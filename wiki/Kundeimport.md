@@ -42,6 +42,9 @@ Brug én række pr. kunde. Kun **kundenummer** og **kundenavn** er obligatoriske
 | 20. Ægtefællens kundenummer | Ægtefællens egen kundepost, når aftalen omfatter ægtefællens selvangivelse. |
 | 21. Budget for andelsboligforening | Ja/nej til at udarbejde budget. |
 | 22. Forbrugsopgørelse for andelsboligforening | Ja/nej til at udarbejde forbrugsopgørelsen. |
+| 23. Solceller tilslutningsår | Året anlægget blev tilsluttet, med fire cifre, fx 2012. |
+| 24. Anlægsstørrelse (kW) | Anlæggets størrelse, fx 6 eller 5,85. |
+| 25. Solcelleproduktion 2012 (kWh) og frem | Én kolonne pr. år til og med indeværende år. Kolonner med navnet *Prod 2025* osv. bliver genkendt. |
 
 ## Initialer på medarbejderne
 
