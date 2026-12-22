@@ -21,7 +21,7 @@ Her er de ord, der går igen i RevisorAI og i vejledningerne, forklaret kort.
 
 | Ord | Betydning |
 | --- | --- |
-| **Opgavepanelet** | Vinduet, der åbner, når du klikker på en opgave. Det har fanerne **Stamdata**, **Arbejdstrin**, **Bilag og dokumentation** og **Historik**, og på nogle opgavetyper også **Noter**. |
+| **Opgavepanelet** | Vinduet, der åbner, når du klikker på en opgave. Det har fanerne **Stamdata**, **Arbejdstrin** og **Historik**, og på nogle opgavetyper også **Noter**. |
 | **Stamdata** | De faste oplysninger om opgaven: kunde, ansvarlig, periode, frister og tidsforbrug. Kundekortet har også en fane, der hedder Stamdata. |
 | **Arbejdstrin** | Opgavens tjekliste, fx *Materiale modtaget*, *Afstemt* og *Faktureret*. Du markerer hvert trin, når det er gjort. |
 | **Trinoversigt** | Trinene vist direkte i opgavelisten, så du kan markere et trin uden at åbne opgaven. Et klik på trinnets knap gemmer dags dato. |
@@ -30,7 +30,6 @@ Her er de ord, der går igen i RevisorAI og i vejledningerne, forklaret kort.
 | **Supplerende trin** | Ekstra trin, som er lagt på netop denne kunde. De står før **Faktureret**. |
 | **Note for denne periode** | En note, der kun står på denne periode. |
 | **Fast note til kommende perioder** | En note, der følger med til de næste perioder af samme opgave. |
-| **Bilag og dokumentation** | Fanen i opgavepanelet med plads til mere dokumentation, fx afstemninger, arbejdspapirer og godkendelser. Det er frivilligt at bruge den. |
 | **Historik** | Hvem der har ændret eller registreret hvad og hvornår. Opgaven og kundekortet har hver deres historik. |
 
 ## Status
