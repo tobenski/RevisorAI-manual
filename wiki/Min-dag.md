@@ -12,7 +12,7 @@ Klik på et tal for at gå direkte til listen.
 
 ## Mine opgaver
 
-Listen viser dine åbne opgaver, delt i **Overskredne**, **Næste 7 dage** og **Senere og uden frist**. Har en opgave både en intern og en officiel frist, bruges den tidligste. Ud for hver opgave står fristens type og dato. På fristdagen står **(I dag)** under datoen, og efter fristen står **(Overskredet)**.
+Listen viser dine åbne opgaver, delt i **Overskredne**, **Næste 7 dage** og **Senere og uden frist**. Har en opgave både en intern og en officiel frist, bruges den tidligste. Ud for hver opgave står fristens type og dato. På fristdagen står **(I dag)** under datoen, og efter fristen står **(Overskredet)**. Er den interne og den officielle frist samme dag, vises datoen kun én gang som **Officiel frist**. Sådan er det, indtil du vælger en tidligere intern frist på opgaven.
 
 Klik på en opgave for at åbne opgavepanelet, hvor du registrerer arbejdet. Se vejledningen til [den enkelte opgavetype](https://github.com/tobenski/RevisorAI-manual/wiki#opgavetyper).
 
