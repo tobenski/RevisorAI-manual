@@ -24,7 +24,7 @@ Som opgaveansvarlig eller teamleder kan du klikke på trinnets knap i opgavelist
 
 Når alle trin er udført eller fravalgt, står opgaven som **Klar til lukning**. Vælg **Luk opgave** i trinoversigten eller panelet. Først da oprettes næste regnskabsår, hvis der er aftalt gentagelse. Det nye år får den faste note, de tilbagevendende fravalg og det forventede tidsforbrug. Årets udførelsesdatoer bliver på den afsluttede opgave under **Kunder → Historik → Afsluttede opgaver**. Kapacitetsplanen medregner forventede kommende år.
 
-På arbejdssiden fra **Min dag** kan du dokumentere arbejdet undervejs. Et regnskab, der allerede lå **Til godkendelse** ved overgangen til arbejdstrinene, kan stadig færdigbehandles med den eksisterende rapport og godkender.
+Vælg **Åbn opgavens arbejdsside** nederst på **Stamdata**. Her kan du dokumentere arbejdet undervejs. Et regnskab, der allerede lå **Til godkendelse** ved overgangen til arbejdstrinene, kan stadig færdigbehandles med den eksisterende rapport og godkender.
 
 Brug typen til årsregnskabet for fx en personlig virksomhed. Kontrollér kundens regnskabsaftale og balancedag, og at opgaven dækker det ønskede regnskabsår. En eventuel personlig selvangivelse har sin egen opgave. Hvis der er aftalt særskilt regnskab, skal klasse A-regnskabet være afsluttet, før personens indberetning registreres.
 

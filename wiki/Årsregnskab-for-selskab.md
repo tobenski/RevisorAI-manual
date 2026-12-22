@@ -45,7 +45,7 @@ Kapacitetsplanen medregner også tidsestimatet for kommende regnskabsår, mens d
 
 ## Årets arbejdspapirer og godkendelser
 
-Åbn **Afsnit på årsopgaven** på arbejdssiden. Brug **Gå til et arbejdstrin** for at finde et bestemt punkt. Under **Formalia** gennemgår du kundevurdering, aftalebrev, ID, LassoX, Creditro, bogføringsprocedure, ejerbog, vedtægter og stiftelsesdokument. Registrér kontrolgrundlag eller begrund **Ikke relevant**, hvor det er muligt. Under **Bilag og arbejdsgrundlag** kan du vise den anvendte bilagsversion ved siden af opgaven.
+Vælg **Åbn opgavens arbejdsside** nederst på **Stamdata**, og åbn **Afsnit på årsopgaven**. Brug **Gå til et arbejdstrin** for at finde et bestemt punkt. Under **Formalia** gennemgår du kundevurdering, aftalebrev, ID, LassoX, Creditro, bogføringsprocedure, ejerbog, vedtægter og stiftelsesdokument. Registrér kontrolgrundlag eller begrund **Ikke relevant**, hvor det er muligt. Under **Bilag og arbejdsgrundlag** kan du vise den anvendte bilagsversion ved siden af opgaven.
 
 1. Under **Årsafstemninger** registrerer du balancedagen og de specifikationer, du har brugt, med deres version. Afstem primo og ultimo pr. konto, forklar differencer, og dokumentér væsentlige udsving. Ved periodisering, anlæg og afgang kan du dokumentere beregninger og følge kladder frem til bogføringen.
 2. Under **Kontotilknytning** gennemgår du forslag til IT-revisor-konti. Kontrollér fordelingen, frigiv **Saldobalance til IT-revisor**, hent CSV-filen og indlæs den uden automatisk moms. Ændringer i afstemningerne kræver en ny kontrol og eksport.

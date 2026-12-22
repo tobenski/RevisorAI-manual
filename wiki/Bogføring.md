@@ -37,7 +37,7 @@ På **Stamdata** har du to store tekstfelter. Skriv fx »Mangler bilag til købe
 
 ## Dokumentér afstemninger og kladder
 
-Åbn arbejdssiden fra **Min dag**. Under **Arbejdspapirer og fund** gemmer du kilde, version, resultat og begrundelse. Under **Balancekonti og manglende bilag** kan du registrere kladdesaldo og bogført saldo, afstemme bankudtog og samle manglende bilag i et beskedudkast. Brug betalingsreferencen igen ved modtagelse. På debitor- og kreditorkonti registrerer du rigtighed og forventet betaling for poster mindst 60 dage over forfald.
+Vælg **Åbn opgavens arbejdsside** nederst på **Stamdata**. Under **Arbejdspapirer og fund** gemmer du kilde, version, resultat og begrundelse. Under **Balancekonti og manglende bilag** kan du registrere kladdesaldo og bogført saldo, afstemme bankudtog og samle manglende bilag i et beskedudkast. Brug betalingsreferencen igen ved modtagelse. På debitor- og kreditorkonti registrerer du rigtighed og forventet betaling for poster mindst 60 dage over forfald.
 
 Her kan du også dokumentere periodisering, afskrivninger og afgang samt gennemgå **Konteringsforslag og kladder**. Ved en understøttet regnskabsforbindelse kan du oprette eller genfinde en ubogført kladde. Kontrollér den faktiske bogføring og saldo, når kladden er behandlet. Ved overdragelse foreslår den ansvarlige eller en leder en kollega og vælger, om det gælder perioden eller også kommende perioder. Kollegaen accepterer på **Min dag**.
 

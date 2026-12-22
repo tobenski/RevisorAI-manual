@@ -35,7 +35,7 @@ Hvis alle fire trin er fast fravalgt, afsluttes den første efterfølgende perio
 
 ## Afstemning, kvitteringer og kundebesked
 
-På arbejdssiden fra **Min dag** kan du dokumentere grundlaget under **Momsafstemning og kundeleverance**. Vælg arbejdsdeling, skæringsdato og væsentlighedsgrænse. **SELV** bruges, når kunden både bogfører og indberetter. Vælg selv **Ikke relevant** på de trin, der udgår ifølge aftalen. En aftalt opfølgning på en kommentar vises på **Min dag**, indtil du registrerer resultatet.
+Vælg **Åbn opgavens arbejdsside** nederst på **Stamdata**. Her kan du dokumentere grundlaget under **Momsafstemning og kundeleverance**. Vælg arbejdsdeling, skæringsdato og væsentlighedsgrænse. **SELV** bruges, når kunden både bogfører og indberetter. Vælg selv **Ikke relevant** på de trin, der udgår ifølge aftalen. En aftalt opfølgning på en kommentar vises på **Min dag**, indtil du registrerer resultatet.
 
 Her kan du bl.a. angive modtagelsesdato og reference, sammenholde rubrikker og bogførte saldi med faktiske kvitteringer og knytte den afstemte balanceversion til perioden. Brug **Klargør kundebesked**, kontrollér betalingsoplysninger og bilag, send beskeden via den aftalte kanal og vælg **Registrér afsendelse**. Ved efterangivelser kan du dokumentere den nye kvittering og reguleringens bogføringsdato.
 
