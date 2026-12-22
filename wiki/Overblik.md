@@ -44,4 +44,9 @@ Listen under skemaet viser kunden, opgaven, den ansvarlige, fristen og hvor mang
 
 Under **Hent overblik** kan du hente lister som Excel-fil eller udskrive dem, fx **Alle aktive opgaver**, **Til godkendelse**, **Frist inden 30 dage** eller **Afsluttet i år**.
 
+- **Udskriv / PDF** åbner listen i en ny fane. Vælg **Udskriv eller gem som PDF**. **Alle aktive opgaver** begynder med et resumé med sumlinjen **I alt**, og derefter følger hver medarbejders opgaver på en ny side.
+- **Excel** henter de samme opgaver. Brug filterknapperne i overskriften til at sortere og filtrere. **Alle aktive opgaver** har også et resumé og en fane pr. medarbejder.
+
+Opgaver med overskredet frist er røde, og opgaver med frist inden for 7 dage er gule.
+
 [Brugermanualens startside](https://github.com/tobenski/RevisorAI-manual/wiki)
