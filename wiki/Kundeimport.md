@@ -56,6 +56,7 @@ Brug én række pr. kunde. Kun **kundenummer** og **kundenavn** er obligatoriske
 | 34. Acontobeløb | Aftalt beløb i kroner ekskl. moms, fx 5.000. Kunden skal have en acontofakturering. |
 | 35. Acontotekst | Vises som **Periode / opgave** på acontofaktureringen. |
 | 36. Fast note til acontofakturering | Vises på acontofaktureringen og følger med til de næste. |
+| 37. Vi laver selvangivelse | Ja/nej for personlige kundetyper. Skriv *Nej*, når fx et interessentskab kun skal have regnskab, fordi ejerne selv er kunder med hver sin selvangivelse. Tomt felt betyder Ja for nye kunder. |
 
 Ansvarlig for moms, bogføring, årsregnskab og selvangivelse gælder både de åbne opgaver og de næste perioder. Kundens kundeansvarlige ændres ikke. Uden en værdi får den kundeansvarlige opgaven.
 
