@@ -51,8 +51,14 @@ Mange kundelister angiver den ansvarlige med initialer, fx `KPR`. Som firmaadmin
 
 1. Vælg **Vælg CSV-fil**. Gennemse udsnittet, og vælg **Tilknyt felter**. Både komma og semikolon kan adskille kolonnerne. Hver fil kan rumme op til 2.000 datarækker, 100 kolonner og 2 MB.
 2. Vælg kundekortfelt for hver relevant kolonne. Lad øvrige kolonner stå på **Bruges ikke**. For kundeansvarlig kan du angive en aktiv medarbejders initialer, arbejdsmail eller et entydigt navn. Initialerne er dem, der står under **Administration → Brugere og adgang**. Store og små bogstaver er ligegyldige.
-3. Vælg **Gennemgå kunder**. Kundenummeret genkender kundekortet i firmaet. Åbn **Se felter** for at kontrollere værdierne. Ved en ændring ser du den tidligere og den foreslåede værdi. Står en række som **Til afklaring**, kan du åbne **Ret rækken**, rette værdierne eller vælge den ansvarlige medarbejder på listen og vælge **Gennemgå rækken igen**. Vælger du en medarbejder for fx initialerne *DJ*, gælder valget også de andre rækker til afklaring med *DJ*. Markér **Godkend ændring** på de rækker, du vil opdatere. Tomme felter bevarer tidligere værdier.
+3. Vælg **Gennemgå kunder**. Kundenummeret genkender kundekortet i firmaet. Åbn **Se felter** for at kontrollere værdierne. Ved en ændring ser du den tidligere og den foreslåede værdi. Står en række som **Til afklaring**, kan du åbne **Ret rækken**, rette værdierne eller vælge den ansvarlige medarbejder på listen og vælge **Gennemgå rækken igen**. Vælger du en medarbejder for fx initialerne *DJ*, gælder valget også de andre rækker til afklaring med *DJ*. Markér **Godkend ændring** på de rækker, du vil opdatere, eller vælg **Godkend alle ændringer** over tabellen. Så markeres alle rækker med status *Ændring*, og du kan fjerne markeringen på enkelte rækker bagefter. Rækker til afklaring kommer ikke med. Tomme felter bevarer tidligere værdier.
 4. Vælg **Godkend import**. Resultatet viser hver række som **Oprettet**, **Opdateret**, **Oversprunget** eller **Afvist**. Kontrollér kundekortet under **Kunder**. Rækker, der stadig er til afklaring, afvises. Ret dem i filen, og indlæs den igen.
+
+## Sæt kundetype og balancedato på kunder, der allerede er importeret
+
+Lav en fil med kolonnerne **Kundenummer**, **Kundenavn**, **Kundetype**, **Balancedato** og **Vi laver regnskab**. Skriv balancedatoen uden årstal, fx `30/06`, og formatér kolonnen som tekst i Excel. Skriv *Ja* i **Vi laver regnskab**, når I udarbejder regnskabet. En kunde, der er importeret uden kundetype, står ellers til *Nej*, og så oprettes regnskabsopgaven ikke.
+
+Når kunden har en kundeansvarlig, opretter RevisorAI opgaverne med det samme. Det første regnskab er for det regnskabsår, der er i gang på importdagen. Er det foregående år ikke færdigt, importerer du det først under **Opgaver** med perioden og kolonnen **Periodeslutning**. RevisorAI opretter så det næste år, når opgaven er afsluttet.
 
 ## Hvis en række kræver afklaring
 
