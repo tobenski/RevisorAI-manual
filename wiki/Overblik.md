@@ -57,17 +57,21 @@ En teamleder kan vælge **Planlæg overarbejde** og se et forslag, hvor timerne 
 
 **Vær opmærksom på** viser, hvad der kan gøre resultatet usikkert: medarbejdere uden arbejdsuge og opgaver, der venter på materiale. Beregningen går ud fra, at materialet kommer i tide. Møder i Outlook er ikke trukket fra, så reserven skal kunne rumme dem.
 
-### Løsningsforslag til planlægningsmødet
+### Rapporter til planlægningsmødet
 
-Som teamleder kan du vælge **Løsningsforslag (PDF)** under konklusionen. Rapporten åbner i en ny fane. Vælg **Udskriv eller gem som PDF**.
+Som teamleder henter du to rapporter under konklusionen, når du har beregnet frem til en dato. De åbner i en ny fane. Vælg **Udskriv eller gem som PDF**.
 
-Første side samler det vigtigste til mødet: hvor mange timer der mangler, og hvad der skal til, for at det går op. Rapporten viser timer pr. medarbejder og ikke de enkelte opgaver.
+**Planlægningsrapport (PDF)** kan altid tages med til mødet. Den viser timer pr. medarbejder og ikke de enkelte opgaver. Øverst står konklusionen. Kan alle frister nås, viser rapporten hver medarbejders arbejdstid, opgavetid, belastning og tid til overs. Mangler der tid, viser den også, hvad der skal til, for at det går op:
 
 1. **Flyt tid mellem medarbejderne** viser, hvor mange timer der skal flyttes fra hvem til hvem, hvilken måned arbejdet har frist i, og hvornår timerne senest skal flyttes. En kollega får kun tid, når kollegaens egne frister stadig kan nås.
 2. **Overarbejde for resten** viser de timer, der er tilbage, når tiden er flyttet, og hvor meget det er ekstra pr. arbejdsdag.
 3. **Frister uden arbejdsdage før fristen** viser timer, hvor fristen fx ligger i en lukkeperiode. Forslaget er den tidligste nye frist, der er tid til. Er fristen officiel, skal arbejdet laves på en lukkedag.
 
-Derefter følger hver medarbejders timer før og efter og de forudsætninger, rapporten bygger på. Rapporten er et forslag og ændrer ikke noget i RevisorAI. Flyt selv opgaverne, og ret frister og arbejdstid bagefter.
+Rapporten ændrer ikke noget i RevisorAI. Flyt selv opgaverne, og ret frister og arbejdstid bagefter.
+
+**Overskredne frister og frister i fare (PDF)** viser de enkelte opgaver med kunde, opgavetype, periode, ansvarlig og frister. Først kommer antallet pr. medarbejder, derefter de overskredne frister med den ældste øverst og til sidst fristerne i fare. En frist er overskredet, når den tidligste af intern og officiel frist er passeret, også hvis opgaven kun mangler godkendelse. En frist er i fare, når den ansvarlige ikke har arbejdstid nok inden fristen. Timerne er de samme som under **Frem til en dato**. Kapacitetsplanens **Frister i fare** kan vise andre frister, fordi den lægger overskredne opgaver først i planen.
+
+Listerne er uden Acontoskat, Acontofakturering og Engagementsforespørgsler. Rapporten skriver, hvor mange der er udeladt.
 
 ### Angiv tid pr. opgavetype
 
