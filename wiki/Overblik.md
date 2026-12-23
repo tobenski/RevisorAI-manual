@@ -59,7 +59,7 @@ En tid, der er rettet på selve opgaven, går altid forud. Er opgaven oprettet m
 
 ### Resterende tid følger arbejdstrinene
 
-Når du krydser arbejdstrin af, falder opgavens resterende tid. Hvert trin har en vægt. Er **Moms afstemt** fx udført på en momsopgave, er det meste af tiden brugt. Et trin sat til **Ikke relevant** får sin andel fordelt på de øvrige trin. Retter du **Resterende minutter** under **Arbejdstrin → Status, ventetid og resttid**, gælder dit tal, indtil du retter det igen. Tøm feltet og gem for at lade RevisorAI beregne tiden igen.
+Når du krydser arbejdstrin af, falder opgavens resterende tid. Hvert trin har en vægt. Er **Moms afstemt** fx udført på en momsopgave, er det meste af tiden brugt. Et trin sat til **Ikke relevant** får sin andel fordelt på de øvrige trin. Tager trinnene en anden del af tiden hos en bestemt kunde, vælger teamlederen kunden under **Administration → Opgaver → Tidsforbrug** og derefter linket under **Fordeling på trin** ud for opgavetypen. Angiv hele procenter, som giver 100 tilsammen, og vælg **Gem fordeling**. **Brug standardfordelingen** fjerner kundens egen fordeling igen. Retter du **Resterende minutter** under **Arbejdstrin → Status, ventetid og resttid**, gælder dit tal, indtil du retter det igen. Tøm feltet og gem for at lade RevisorAI beregne tiden igen.
 
 ## Chefoverblik
 

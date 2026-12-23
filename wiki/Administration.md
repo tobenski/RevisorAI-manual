@@ -43,7 +43,7 @@ Teamledere og underskrivende revisorer kan oprette og rette skabeloner:
 
 ### Tidsforbrug pr. opgavetype
 
-Teamledere kan under fanen **Tidsforbrug** angive, hvor lang tid hver opgavetype normalt tager, og give en kunde sin egen tid. Se [Angiv tid pr. opgavetype](https://github.com/tobenski/RevisorAI-manual/wiki/Overblik#angiv-tid-pr-opgavetype).
+Teamledere kan under fanen **Tidsforbrug** angive, hvor lang tid hver opgavetype normalt tager, og give en kunde sin egen tid og sin egen fordeling på arbejdstrinene. Se [Angiv tid pr. opgavetype](https://github.com/tobenski/RevisorAI-manual/wiki/Overblik#angiv-tid-pr-opgavetype).
 
 ### Opgavetyper pr. medarbejder
 
