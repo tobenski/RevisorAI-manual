@@ -23,9 +23,9 @@ Skemaet har én række pr. medarbejder og én kolonne pr. uge. Tallet i hver bok
 | Gul | Højst 10 % af tiden er ledig. |
 | Grøn | Der er ledig tid. |
 
-Klik på en boks for at se ugens opgaver og frister for medarbejderen. Står der **Arbejdsuge mangler** under et navn, har medarbejderen ingen arbejdsuge, og planen regner med nul timer. Se [Arbejdstid og fravær](https://github.com/tobenski/RevisorAI-manual/wiki/Arbejdstid-og-fravær).
+Klik på en boks for at se ugens opgaver og frister for medarbejderen. Står der **Arbejdsuge mangler** under et navn, har medarbejderen ingen arbejdsuge, og firmaet har ingen standarduge. Planen regner med nul timer. Se [Arbejdstid og fravær](https://github.com/tobenski/RevisorAI-manual/wiki/Arbejdstid-og-fravær).
 
-Planen medregner både oprettede opgaver og kommende perioder, der endnu ikke er oprettet. De står med **(forventet)** efter navnet.
+Planen medregner både oprettede opgaver og kommende opgaver fra kundernes aftaler, der endnu ikke er oprettet. De står med **(forventet)** efter navnet. Opgaver, der venter på materiale, er også med. Planen regner med, at materialet kommer i tide, og viser, hvor mange der venter.
 
 ### Frister i fare
 
@@ -45,11 +45,21 @@ Vælg fanen **Frem til en dato** for at se, om teamet kan nå opgaverne til og m
 1. Vælg datoen under **Til og med**. Datoen tæller med. Skal I være færdige inden en ferie, så vælg den sidste arbejdsdag før ferien.
 2. Vælg **Beregn**.
 
-Beregningen tager alle opgaver, der har frist til og med datoen, også overskredne opgaver og kommende perioder af bogføring, moms, årsregnskab og andre opgaver, der gentages. Har en opgave både en intern og en officiel frist, bruges den tidligste. Opgaver, der er til godkendelse, er ikke med. Reserven lægges oven i opgavetiden.
+Beregningen tager alle opgaver, der har frist til og med datoen, også overskredne opgaver og kommende opgaver fra kundernes aftaler, før de er oprettet. De står med **(forventet)** efter navnet. Har en opgave både en intern og en officiel frist, bruges den tidligste. Opgaver, der er til godkendelse, er ikke med. Reserven lægges oven i opgavetiden.
 
 Under **Pr. medarbejder** står der **Kan nås** eller, hvor mange timer medarbejderen **Mangler**. Det er det mindste antal ekstra timer, der skal til for at holde fristerne undervejs og blive færdig til datoen. Planlagt overarbejde er allerede regnet med. Ledig tid hos en kollega er ikke trukket fra. En teamleder kan vælge **Planlæg overarbejde** og se et forslag, hvor timerne er fordelt jævnt på arbejdsdagene. Intet gemmes, før du vælger **Gem overarbejde for perioden**.
 
-**Vær opmærksom på** viser, hvad der kan gøre resultatet usikkert: medarbejdere uden arbejdsuge, opgaver, der stadig står til standardtiden på 30 minutter, og opgaver, der venter på materiale. Beregningen går ud fra, at materialet kommer i tide. Møder i Outlook er ikke trukket fra. Den næste acontofakturering, acontoskat, selvangivelse, budgetudkast og forbrugsregnskab fra kundens aftaler tæller først med, når opgaven er oprettet.
+**Vær opmærksom på** viser, hvad der kan gøre resultatet usikkert: medarbejdere uden arbejdsuge, opgaver, der stadig står til standardtiden på 30 minutter, og opgaver, der venter på materiale. Beregningen går ud fra, at materialet kommer i tide. Møder i Outlook er ikke trukket fra, så reserven skal kunne rumme dem.
+
+### Angiv tid pr. opgavetype
+
+Som teamleder åbner du **Administration → Opgaver → Tidsforbrug** og skriver, hvor mange timer og minutter en opgave af hver type normalt tager. Vælg **Gem tider**. Tiden bruges med det samme på åbne og kommende opgaver, som står til standardtiden på 30 minutter. Vælg en kunde og **Vis tider**, hvis kunden tager længere eller kortere tid end normalt. Udfyld kun de opgavetyper, der afviger. Et tomt felt bruger opgavetypens tid.
+
+En tid, der er rettet på selve opgaven, går altid forud. Er opgaven oprettet med en anden tid end 30 minutter, bruges den, medmindre kunden har fået sin egen tid. Acontofakturering er altid 10 minutter.
+
+### Resterende tid følger arbejdstrinene
+
+Når du krydser arbejdstrin af, falder opgavens resterende tid. Hvert trin har en vægt. Er **Moms afstemt** fx udført på en momsopgave, er det meste af tiden brugt. Et trin sat til **Ikke relevant** får sin andel fordelt på de øvrige trin. Retter du **Resterende minutter** under **Arbejdstrin → Status, ventetid og resttid**, gælder dit tal, indtil du retter det igen. Tøm feltet og gem for at lade RevisorAI beregne tiden igen.
 
 ## Chefoverblik
 
