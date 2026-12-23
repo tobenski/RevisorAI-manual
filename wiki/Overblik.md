@@ -47,9 +47,11 @@ Vælg fanen **Frem til en dato** for at se, om teamet kan nå opgaverne til og m
 
 Beregningen tager alle opgaver, der har frist til og med datoen, også overskredne opgaver og kommende opgaver fra kundernes aftaler, før de er oprettet. De står med **(forventet)** efter navnet. Har en opgave både en intern og en officiel frist, bruges den tidligste. Opgaver, der er til godkendelse, er ikke med. Reserven lægges oven i opgavetiden.
 
-Under **Pr. medarbejder** står der **Kan nås** eller, hvor mange timer medarbejderen **Mangler**. Det er det mindste antal ekstra timer, der skal til for at holde fristerne undervejs og blive færdig til datoen. Planlagt overarbejde er allerede regnet med. Ledig tid hos en kollega er ikke trukket fra. En teamleder kan vælge **Planlæg overarbejde** og se et forslag, hvor timerne er fordelt jævnt på arbejdsdagene. Intet gemmes, før du vælger **Gem overarbejde for perioden**.
+Øverst står konklusionen. Den viser, om teamet samlet har timer til overs eller mangler timer, og hvem der ikke selv kan nå sine frister. **Samlet for teamet** er arbejdstiden minus opgavetiden. **Nødvendigt overarbejde** regnes for hver medarbejder for sig, fordi ledig tid hos en kollega ikke automatisk flytter opgaverne. Derfor kan teamet have tid til overs, selv om en medarbejder mangler timer.
 
-**Vær opmærksom på** viser, hvad der kan gøre resultatet usikkert: medarbejdere uden arbejdsuge, opgaver, der stadig står til standardtiden på 30 minutter, og opgaver, der venter på materiale. Beregningen går ud fra, at materialet kommer i tide. Møder i Outlook er ikke trukket fra, så reserven skal kunne rumme dem.
+Under **Pr. medarbejder** ser du de samme to tal for hver enkelt. Overarbejdet er det mindste antal ekstra timer, der skal til for at holde fristerne undervejs og blive færdig til datoen. Det kan også være nødvendigt hos en medarbejder med tid til overs, hvis en frist ligger, før der er arbejdstid nok. Flyt opgaver til en kollega, eller planlæg overarbejde. Planlagt overarbejde er allerede regnet med. En teamleder kan vælge **Planlæg overarbejde** og se et forslag, hvor timerne er fordelt jævnt på arbejdsdagene. Intet gemmes, før du vælger **Gem overarbejde for perioden**.
+
+**Vær opmærksom på** viser, hvad der kan gøre resultatet usikkert: medarbejdere uden arbejdsuge og opgaver, der venter på materiale. Beregningen går ud fra, at materialet kommer i tide. Møder i Outlook er ikke trukket fra, så reserven skal kunne rumme dem.
 
 ### Angiv tid pr. opgavetype
 
@@ -59,7 +61,9 @@ En tid, der er rettet på selve opgaven, går altid forud. Er opgaven oprettet m
 
 ### Resterende tid følger arbejdstrinene
 
-Når du krydser arbejdstrin af, falder opgavens resterende tid. Hvert trin har en vægt. Er **Moms afstemt** fx udført på en momsopgave, er det meste af tiden brugt. Et trin sat til **Ikke relevant** får sin andel fordelt på de øvrige trin. Tager trinnene en anden del af tiden hos en bestemt kunde, vælger teamlederen kunden under **Administration → Opgaver → Tidsforbrug** og derefter linket under **Fordeling på trin** ud for opgavetypen. Angiv hele procenter, som giver 100 tilsammen, og vælg **Gem fordeling**. **Brug standardfordelingen** fjerner kundens egen fordeling igen. Retter du **Resterende minutter** under **Arbejdstrin → Status, ventetid og resttid**, gælder dit tal, indtil du retter det igen. Tøm feltet og gem for at lade RevisorAI beregne tiden igen.
+Når du krydser arbejdstrin af, falder opgavens resterende tid. Hvert trin har en vægt. Er **Moms afstemt** fx udført på en momsopgave, er det meste af tiden brugt. Et trin sat til **Ikke relevant** får sin andel fordelt på de øvrige trin.
+
+Teamledere kan ændre, hvor meget hvert trin fylder. Åbn **Administration → Opgaver → Tidsforbrug**, og vælg **Ret fordeling** ud for opgavetypen. Fordelingen gælder så for alle kunder. Vælg først en kunde og **Vis tider**, hvis den kun skal gælde for den kunde. Angiv hele procenter, som giver 100 tilsammen, og vælg **Gem fordeling**. **Brug standardfordelingen** fjerner ændringen igen. Retter du **Resterende minutter** under **Arbejdstrin → Status, ventetid og resttid**, gælder dit tal, indtil du retter det igen. Tøm feltet og gem for at lade RevisorAI beregne tiden igen.
 
 ## Chefoverblik
 
