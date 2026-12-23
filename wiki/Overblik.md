@@ -49,7 +49,11 @@ Beregningen tager alle opgaver, der har frist til og med datoen, også overskred
 
 Øverst står konklusionen. Den viser, om teamet samlet har timer til overs eller mangler timer, og hvem der ikke selv kan nå sine frister. **Samlet for teamet** er arbejdstiden minus opgavetiden. **Nødvendigt overarbejde** regnes for hver medarbejder for sig, fordi ledig tid hos en kollega ikke automatisk flytter opgaverne. Derfor kan teamet have tid til overs, selv om en medarbejder mangler timer.
 
-Under **Pr. medarbejder** ser du de samme to tal for hver enkelt. Overarbejdet er det mindste antal ekstra timer, der skal til for at holde fristerne undervejs og blive færdig til datoen. Det kan også være nødvendigt hos en medarbejder med tid til overs, hvis en frist ligger, før der er arbejdstid nok. Flyt opgaver til en kollega, eller planlæg overarbejde. Planlagt overarbejde er allerede regnet med. En teamleder kan vælge **Planlæg overarbejde** og se et forslag, hvor timerne er fordelt jævnt på arbejdsdagene. Intet gemmes, før du vælger **Gem overarbejde for perioden**.
+Under **Pr. medarbejder** ser du de samme to tal for hver enkelt. Overarbejdet er det mindste antal ekstra timer, der skal til for at holde fristerne undervejs og blive færdig til datoen. Det kan også være nødvendigt hos en medarbejder med tid til overs, hvis en frist ligger, før der er arbejdstid nok. Flyt opgaver til en kollega, eller planlæg overarbejde. Planlagt overarbejde er allerede regnet med.
+
+Lukkedage, helligdage, ferie og fravær er trukket fra arbejdstiden. Under medarbejderens arbejdstid står antallet af arbejdsdage, og om der er registreret ferie eller fravær. Ligger en frist i en lukkeperiode uden arbejdsdage før fristen, står timerne for sig. Flyt fristen, eller lav opgaven på en lukkedag.
+
+En teamleder kan vælge **Planlæg overarbejde** og se et forslag, hvor timerne er fordelt jævnt på arbejdsdagene. Intet gemmes, før du vælger **Gem overarbejde for perioden**.
 
 **Vær opmærksom på** viser, hvad der kan gøre resultatet usikkert: medarbejdere uden arbejdsuge og opgaver, der venter på materiale. Beregningen går ud fra, at materialet kommer i tide. Møder i Outlook er ikke trukket fra, så reserven skal kunne rumme dem.
 
