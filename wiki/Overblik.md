@@ -1,6 +1,6 @@
-# Overblik: kapacitetsplan og chefoverblik
+# Overblik: kapacitetsplan, frem til en dato og chefoverblik
 
-Vælg **Overblik** i venstremenuen for at se, om teamet har tid nok til opgaverne de kommende uger. Siden har fanen **Kapacitetsplan**, som alle kan se, og fanen **Chefoverblik**, som kun teamledere kan se.
+Vælg **Overblik** i venstremenuen for at se, om teamet har tid nok til opgaverne de kommende uger. Siden har fanerne **Kapacitetsplan** og **Frem til en dato**, som alle kan se, og fanen **Chefoverblik**, som kun teamledere kan se.
 
 ## Kapacitetsplan
 
@@ -37,6 +37,19 @@ Listen under skemaet viser kunden, opgaven, den ansvarlige, fristen og hvor mang
 - Vælg **Med ekstra timer** i stedet for **Normal arbejdstid** for at se planen med registreret overarbejde.
 - Klik på en medarbejders uge, og brug **Afprøv ekstra timer** for at se, om fx 5 ekstra timer løser tidsmanglen. Vælg **Gem scenarie**, hvis det skal med i planen.
 - Klik på medarbejderens navn for at rette arbejdstid og fravær.
+
+## Frem til en dato
+
+Vælg fanen **Frem til en dato** for at se, om teamet kan nå opgaverne til og med en bestemt dato, eller hvor mange timers overarbejde der mangler. Alle medarbejdere kan bruge fanen.
+
+1. Vælg datoen under **Til og med**. Datoen tæller med. Skal I være færdige inden en ferie, så vælg den sidste arbejdsdag før ferien.
+2. Vælg **Beregn**.
+
+Beregningen tager alle opgaver, der har frist til og med datoen, også overskredne opgaver og kommende perioder af bogføring, moms, årsregnskab og andre opgaver, der gentages. Har en opgave både en intern og en officiel frist, bruges den tidligste. Opgaver, der er til godkendelse, er ikke med. Reserven lægges oven i opgavetiden.
+
+Under **Pr. medarbejder** står der **Kan nås** eller, hvor mange timer medarbejderen **Mangler**. Det er det mindste antal ekstra timer, der skal til for at holde fristerne undervejs og blive færdig til datoen. Planlagt overarbejde er allerede regnet med. Ledig tid hos en kollega er ikke trukket fra. En teamleder kan vælge **Planlæg overarbejde** og se et forslag, hvor timerne er fordelt jævnt på arbejdsdagene. Intet gemmes, før du vælger **Gem overarbejde for perioden**.
+
+**Vær opmærksom på** viser, hvad der kan gøre resultatet usikkert: medarbejdere uden arbejdsuge, opgaver, der stadig står til standardtiden på 30 minutter, og opgaver, der venter på materiale. Beregningen går ud fra, at materialet kommer i tide. Møder i Outlook er ikke trukket fra. Den næste acontofakturering, acontoskat, selvangivelse, budgetudkast og forbrugsregnskab fra kundens aftaler tæller først med, når opgaven er oprettet.
 
 ## Chefoverblik
 
